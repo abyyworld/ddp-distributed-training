@@ -33,20 +33,25 @@ It simulates multi-GPU training using multiple CPU processes via `torchrun`.
 ```bash
 OMP_NUM_THREADS=1 torchrun --standalone --nproc_per_node=2 ddp_train.py
 ```
+
 ---
 
-▶️ Run (4 processes)
+## ▶️ Run (4 processes)
 
+```bash
 OMP_NUM_THREADS=1 torchrun --standalone --nproc_per_node=4 ddp_train.py
+```
 
 ---
 
-📦 Requirements
+## 📦 Requirements
+
+```bash
 pip install torch torchvision
+```
 
 ---
 
-```markdown
 ## 🏷 Technologies
 
 - Python
@@ -54,12 +59,14 @@ pip install torch torchvision
 - DistributedDataParallel (DDP)
 - torchrun
 - WSL2
-```
+
 ---
 
-🛠 Setup Instructions
+## 🛠 Setup Instructions
+
+```bash
 # Clone repository
-git clone https://github.com/kenny0203/ddp-distributed-training.git
+git clone https://github.com/abyyworld/ddp-distributed-training.git
 cd ddp-distributed-training
 
 # Create virtual environment
@@ -68,6 +75,4 @@ source venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
-
-
-
+```
