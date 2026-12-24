@@ -7,7 +7,9 @@ from torch.utils.data.distributed import DistributedSampler
 
 class ToyDataset(Dataset):
     def __init__(self, n=8000, d=128):
-        self.x = torch.randn(n, d)
+        # same seed in every process, so the sampler shards one shared dataset
+        g = torch.Generator().manual_seed(0)
+        self.x = torch.randn(n, d, generator=g)
         self.y = (self.x.sum(dim=1) > 0).long()
     def __len__(self): return self.x.size(0)
     def __getitem__(self, i): return self.x[i], self.y[i]
