@@ -41,4 +41,4 @@ The earlier version of this page: [docs/details.md](docs/details.md).
 
 ## Licence
 
-There is no licence file yet.
+MIT, see [LICENSE](LICENSE).
